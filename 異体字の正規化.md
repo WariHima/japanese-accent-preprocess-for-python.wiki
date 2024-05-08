@@ -1,1 +1,0 @@
-https://kanji-database.sourceforge.net/variants/variants.html
